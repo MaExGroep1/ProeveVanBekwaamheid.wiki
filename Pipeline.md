@@ -14,10 +14,6 @@
 
 ## Trello Conventions
 
-### Backlog
-
-In de backlog zitten alle userstories waar nog niet aan gewerkt wordt
-
 ### User Stories
 
 Aan het begin van het project worden grotendeels van alle userstories gemaakt, maar userstories kunnen altijd later toegevoegd worden aan de "Backlog".
