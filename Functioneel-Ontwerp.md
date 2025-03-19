@@ -1,0 +1,1 @@
+Het functionele ontwerp van het spel
