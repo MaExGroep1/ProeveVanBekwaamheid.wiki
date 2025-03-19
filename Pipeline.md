@@ -14,33 +14,36 @@
 
 ## Trello Conventions
 
-User Stories
+### Backlog
 
-Formatting: Als [Persoon] wil ik dat [Algemene user story] omdat [goede reden om een userstory te hebben]
-Nummer een Userstory altijd na het laatste Bijv: laatste US is US 20 dan maak jij US 21 het maakt niet uit wat ervoor komt
+In de backlog zitten alle userstories waar nog niet aan gewerkt wordt
 
-Wanneer een Userstory gekozen word door iemand om er aan te werken maak de gebruiker een To Do list in de Userstory
+### User Stories
 
-![image](https://github.com/user-attachments/assets/bc41eaa9-29bb-40e7-b24a-6229bc3cf525)
+Aan het begin van het project worden grotendeels van alle userstories gemaakt, maar userstories kunnen altijd later toegevoegd worden aan de "Backlog".
 
+Een user story is een korte beschrijving van wat een speler wil doen in het spel en waarom.
 
-Daarna maak je to do's aan die vernoem je naar je US bijvoorbeeld voor US 21 maak je To Do's deze noem je dan 21.1, 21.2, etc...
+**Formatting:** US.[_Nummer US_] Als [_Persoon_] wil ik dat [_Actie_] omdat [_Doel_].<br>
+**Voorbeeld:** US.1 Als speler wil ik dat ik kan slaan zodat ik enemies kan damagen.
 
-Wanneer de To Do's af zijn zet je ze om naar kaarten met de Convert to card knop
+Nummer een Userstory altijd na de laatste Bijv: de laatste US is US 20 dan maak jij US 21.
 
-![image](https://github.com/user-attachments/assets/0d6a7b6f-be9d-4b46-9628-4df9ae5cc494)
+Wanneer een Userstory gekozen word door iemand om er aan te werken maak de gebruiker een To Do list in de Userstory. Wanneer er aan een userstory wordt gewerkt moet deze in de Sprint lijst worden toegevoed. Aan het einde van print worden de openstaande userstories naar de volgende sprint gezet en de afgesloten userstories naar de "US Done 🎉" lijst.
 
+### To-do
 
-Kopieer een link naar de basiskaart
+Een To-Do is een specifieke taak die moet worden uitgevoerd. Het is vaak kort en actiegericht. To-Do's worden afgeleid van een user story en helpen bij het opdelen van werk in behapbare stukken.
 
-![image](https://github.com/user-attachments/assets/ba215ff9-2032-4cd6-9618-6a011df17737)
+**Formatting:** [_Nummer US_].[_Nummer taak_] [_taak_].<br>
+**Voorbeeld:** 1.1 Voeg een slag hitbox aan de player toe.
 
+Nadat je een To-Do aanmaakt moet je deze linken aan de gekoppeld Userstory en in de "To Do" lijst zetten. Wanneer je aan een To-Do gaat werken kan je de To-Do aan jezelf assignen door er over te hoveren en de spatiebalk te clicken. Daarna kan je hem in de "Doing" lijst draggen tot je klaar bent met de To-Do. Wanneer je klaar bent met een To-Do gaat hij in de "In Review" lijst. Wanneer een To-Do op de main branch staat en voldoet aan de Definition of Done kan de To-Do naar "Done 🎉".
 
-In je Nieuwe To Do cards moet je de kaart attachen
+### Definition of Done
 
-![image](https://github.com/user-attachments/assets/013c02ed-d64f-4006-8b29-609be76b1981)
-
-
-Wanneer deze geattached is moet je ze connecten
-
-![image](https://github.com/user-attachments/assets/5f002313-df61-4dfe-a524-56b23034b93d)
+* De code is geschreven en getest
+* Er zijn geen kritieke bugs of crashes
+* De feature werkt zoals beschreven in de user story
+* De code is gereviewd door een teamlid
+* De code is goed gecomment (Naast utility scripts)
