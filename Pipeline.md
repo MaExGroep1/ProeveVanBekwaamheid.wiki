@@ -1,16 +1,16 @@
 - Voor elke userstory waar aan gewerkt wordt, moet een git branch aangemaakt worden.
 - Art taken:
-  - Als er art klaar is, dan wordt dit eerst gestuurd in het art-feedback kanaal in, dit wordt dan gecheked door Luuk en/of Rida. 
+  - Als er art klaar is, dan wordt dit eerst gestuurd in het art-feedback kanaal in, dit wordt dan gecheked door een art lead. 
   - Als dit goed is dan wordt het in Unity gezet door de artist zelf. 
   - Hierna worden potentieel verdere dingen, zoals: implementeren van animaties of toevoegen van effects gedaan door een dev als dit nodig is. 
   - Zodra alle to-do's klaar zijn, wordt er een pull requests aangemaakt. 
-  - Deze wordt dan gechecked door Sten of er geen merge issues zijn en of het volgens alle afspraken en conventies is gemaakt. 
-  - Als dit goed is, dan merged Sten het met de main branch.
-- Dev taken:
+  - Deze wordt dan gechecked door een dev of er geen merge issues zijn en of het volgens alle afspraken en conventies is gemaakt. 
+  - Als dit goed is, dan wordt de pull request approved en gemerged.
+- Dev taken
   - Als er een dev taak klaar is, dan wordt dit eerst getest door een andere dev en als het een belangrijk gameplay element is ook door een artist.
   - Als dit goed is en alle to-do's zijn klaar dan wordt er een pull request gemaakt.
-  - Dan wordt de code en conventies nagekeken door een willekurige dev.
-  - Zodra de code goedgekeurd is, dan merged Sten het met de main branch
+  - Dan word de code en conventies nagekeken door een willekurige dev.
+  - Zodra de code goedgekeurd is, dan word het gemerged met de main branch
 
 ## Trello Conventions
 
