@@ -25,7 +25,22 @@ Een user story is een korte beschrijving van wat een speler wil doen in het spel
 
 Nummer een Userstory altijd na de laatste Bijv: de laatste US is US 20 dan maak jij US 21.
 
-Wanneer een Userstory gekozen word door iemand om er aan te werken maak de gebruiker een To Do list in de Userstory. Wanneer er aan een userstory wordt gewerkt moet deze in de Sprint lijst worden toegevoed. Aan het einde van print worden de openstaande userstories naar de volgende sprint gezet en de afgesloten userstories naar de "US Done 🎉" lijst.
+Als een usertstory word aangemaakt dan worden er ook labels aan gegeven, waarvan minimaal dev, art of audio en minimaal een prioriteit.
+
+| Label| Omschrijving |
+| ------------- | ------------- |
+| HIGHEST PRIORITY | Grote toevoegingen die cruciaal zijn voor het spel, zonder dit deel kan het spel niet of slecht gespeeld worden |
+| HIGH PRIORITY | Toevoegingen of verbeteringen die deel zijn van de core gameplay van het spel |
+| MEDIUM PRIORITY | Extra's of verbeteringen die niet deel zijn van de core gamepelay |
+| LOW PRIORITY | Kleine extra’s of verbeteringen die de gameplay licht verbeteren, maar geen impact hebben op de gameplay of functionaliteit. |
+| Art | Taken die gedaan worden door een artist, zoals: models, textures, animaties, etc |
+| Dev| Taken die gedaan worden door een developer, zoals: code, implementaties, bug fixes, etc |
+| Audio | Het maken, bewerken en opnemen van audio, dit gaat niet over het implementeren |
+| User test feedback | Feedback die we gekregen hebben van een user test |
+
+Tijdens de sprint planning plannen we in welke user stories we willen maken die sprint. We kijken eerst naar de hoogste prioriteiten en schatten in hoe lang deze gaat duren door middel van effort points. We schatten ook in hoeveel effort points we hebben in een sprint. Door middel hiervan plannen we in hoeveel user stories we in een sprint kunnen plannen.
+
+Wanneer een Userstory gekozen word door iemand om er aan te werken, dan maakt de gebruiker een To Do list in de Userstory. Wanneer er aan een userstory wordt gewerkt moet deze in de Sprint lijst worden toegevoed. Aan het einde van print worden de openstaande userstories naar de volgende sprint gezet en de afgesloten userstories naar de "US Done 🎉" lijst.
 
 ### To-do
 
