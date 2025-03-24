@@ -1,1 +1,1 @@
-Hier komt het Technisch ontwerp.
+[Link naar technisch ontwerp](https://docs.google.com/document/d/1Ggl7A66DDrH71Wtq5iBK97H9jE5bK9cU5yE0PzBsqrE/edit?tab=t.0)
