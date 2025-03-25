@@ -68,29 +68,35 @@ Hieronder zie je de volgorde hoe wij onze code structureren. Dit helpt bij de le
 - **Public properties**: 
   - Publieke getters en setters voor gecontroleerde toegang tot de class variables.
 
-### 3. Unity lifecycle methods
+### 3. Events
+- **Public Events**:
+  - Begin met public events.
+- **Private events**:
+  - Interne events van de class
+
+### 4. Unity lifecycle methods
 - Plaats Unity-specifieke levenscyclusmethoden in de volgorde waarin Unity ze aanroept:
   - `Awake()`
   - `Start()`
   - `Update()`
   - Anderen (`FixedUpdate`, `LateUpdate`, enz.)
 
-### 4. Public methods
+### 5. Public methods
 - Methoden die kunnen worden aangeroepen door andere klassen.
 
-### 5. Interface Implementaties
+### 6. Interface Implementaties
 - Implementaties van methoden die gedefinieerd zijn in interfaces waar de klasse zich aan houdt.
 
-### 6. Protected methods
+### 7. Protected methods
 - Methoden toegankelijk binnen de Class en zijn subclasses.
 
-### 7. Private methods
+### 8. Private methods
 - Methoden voor intern gebruik in de klasse.
 
-### 8. Statische methods en Variabelen
+### 9. Statische methods en Variabelen
 - Statische methoden en variabelen, gegroepeerd naar hun toegankelijkheid (public, protected, private).
 
-### 9. Coroutines
+### 10. Coroutines
 - Groepeer coroutines (`IEnumerator` methoden voor gebruik met `StartCoroutine`) (public, protected, private).
 
 ## Aanvullende Richtlijnen
@@ -253,6 +259,6 @@ if(names[i] == searchValue){
 
 #### Alles is standaard private
 
-Variabelen zijn ALTIJD private. Als je andere Classes toegang wilt geven tot de variabelen dan maak je gebruik van getters&setters (zie onderaan deze pagina voor een voorbeeld).
+Variabelen zijn ALTIJD private. Als je andere Classes toegang wilt geven tot de variabelen dan maak je gebruik van getters&setters.
 Functies zijn standaard private. Sommige maak je public op het moment dat je zeker weet dat andere Classes erbij moeten mogen.
 Hierdoor krijgen Classes een nette API. Ook voorkom je zo dat niet elke Class elkaars gegevens mag aanpassen.
