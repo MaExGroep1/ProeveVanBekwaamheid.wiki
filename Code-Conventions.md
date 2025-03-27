@@ -260,5 +260,5 @@ if(names[i] == searchValue){
 #### Alles is standaard private
 
 Variabelen zijn ALTIJD private. Als je andere Classes toegang wilt geven tot de variabelen dan maak je gebruik van getters&setters.
-Functies zijn standaard private. Sommige maak je public op het moment dat je zeker weet dat andere Classes erbij moeten mogen.
+Functies zijn standaard private. Sommige maak je public op het moment dat je zeker weet dat andere Classes erbij moeten.
 Hierdoor krijgen Classes een nette API. Ook voorkom je zo dat niet elke Class elkaars gegevens mag aanpassen.
