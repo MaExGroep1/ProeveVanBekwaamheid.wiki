@@ -122,7 +122,7 @@ public void myMethod(){
 Gebruik 'var' inplaats van een Type als de rechterkant van je code duidelijk laat zien wat de type is.
 
 ```c#
-var name = "OperationStarfall";
+var name = "Buggie";
 var strength = 255;
 ```
 
