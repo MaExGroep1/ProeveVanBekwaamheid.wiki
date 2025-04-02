@@ -1,8 +1,3 @@
-Omschrijf hier zoveel mogelijk code conventions met voorbeelden:
-Houd je bij het ontwikkelen ook aan de conventions. De beoordelaars willen niet aan de code kunnen zien wie wat heeft geprogrammeerd.
-
-# Code conventions
-
 ##### Hoe bepaal je de naam?
 
 ###### Bij Classes:
