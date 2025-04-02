@@ -41,6 +41,7 @@ Art Voorbeeld:
 |lighting | Adjusting lighting setups |
 | scene | Placing or modifying objects in the scene |
 | concept | Adding or updating concept art |
+| build | Adds an new build or changes build settings |
 
 **Scope:** dit gaat over wat je hebt toegevoegd of veranderd, dit is eigenlijk bijna altijd ook de naam van je branch.
 
