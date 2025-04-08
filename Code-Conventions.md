@@ -153,6 +153,9 @@ for (int i = 0; i < l; i++){
 	}
 }
 ```
+### user-defined types
+User-defined types zijn: classes, interfaces, enumerators, sructures en delagtes.
+Maak voor deze altijd een eigen script en hou ze gesplitst. Maak dus bjvoorbeeld geen struct aan in een class.
 
 #### Gebruik van ternary operator
 Gebruik een ternary operator om een `if` `else` statement op 1 regel te schrijven.
