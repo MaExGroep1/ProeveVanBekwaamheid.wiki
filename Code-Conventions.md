@@ -157,6 +157,32 @@ for (int i = 0; i < l; i++){
 User-defined types zijn: classes, interfaces, enumerators, sructures en delagtes.
 Maak voor deze altijd een eigen script en hou ze gesplitst. Maak dus bjvoorbeeld geen struct aan in een class.
 
+###### Slecht voorbeeld:
+```c#
+public class MyClass : Monobehaviour
+{
+    public struct MyStruct
+    {
+        string MyString;
+    }
+    
+    private MyStruct _myStruct;
+}
+```
+###### Goed voorbeeld:
+```c#
+public class myClass : Monobehaviour
+{
+    private MyStruct _myStruct;
+}
+```
+```c#
+public struct MyStruct
+{
+    string MyString;
+}
+```
+
 #### Gebruik van ternary operator
 Gebruik een ternary operator om een `if` `else` statement op 1 regel te schrijven.
 
