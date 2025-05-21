@@ -56,7 +56,7 @@ Hieronder zie je de volgorde hoe wij onze code structureren. Dit helpt bij de le
   - Begin met publieke velden. Het liefste zien we geen publieke variabelen voor goede encapsulation
 - **Serialized private variables**: 
   - Geserializeerde private velden, aanpasbaar in de Unity Editor.
-- **Private variables**: 
+- **Protected variables**: 
   - Interne statusvariabelen van de class, die ook gebruikt kunnen worden door inheritors.
 - **Private variables**: 
   - Interne statusvariabelen van de class.
