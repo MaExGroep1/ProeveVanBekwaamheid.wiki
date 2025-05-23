@@ -7,10 +7,9 @@ Hier vind je de links naar de volgende producten:
 - [Code Conventions voor het project](https://github.com/MaExGroep1/ProeveVanBekwaamheid/wiki/Code-Conventions)
 - [Pipeline van het project](https://github.com/MaExGroep1/ProeveVanBekwaamheid/wiki/Pipeline)
 - [Functioneel Ontwerp van de game](https://github.com/MaExGroep1/ProeveVanBekwaamheid/wiki/Functioneel-Ontwerp)
+- [Technisch ontwerp van de game](https://github.com/MaExGroep1/ProeveVanBekwaamheid/wiki/Technisch-Ontwerp)
 - [Verdere Documenten](https://github.com/MaExGroep1/ProeveVanBekwaamheid/wiki/Verdere-Documenten)
 
 ***
 
-
-- [Technisch ontwerp van de game](https://github.com/MaExGroep1/ProeveVanBekwaamheid/wiki/Technisch-Ontwerp)
 - [Test footage](https://github.com/MaExGroep1/ProeveVanBekwaamheid/wiki/Testfootage)
