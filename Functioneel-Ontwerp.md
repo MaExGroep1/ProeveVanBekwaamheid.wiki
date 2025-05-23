@@ -1,1 +1,1 @@
-Het functionele ontwerp van het spel
+[Functioneel Ontwerp.pdf](https://github.com/user-attachments/files/20416530/Functioneel.Ontwerp.pdf)
