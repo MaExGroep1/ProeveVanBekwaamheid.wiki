@@ -9,7 +9,5 @@ Hier vind je de links naar de volgende producten:
 - [Functioneel Ontwerp van de game](https://github.com/MaExGroep1/ProeveVanBekwaamheid/wiki/Functioneel-Ontwerp)
 - [Technisch ontwerp van de game](https://github.com/MaExGroep1/ProeveVanBekwaamheid/wiki/Technisch-Ontwerp)
 - [Verdere Documenten](https://github.com/MaExGroep1/ProeveVanBekwaamheid/wiki/Verdere-Documenten)
-
-***
-
 - [Test footage](https://github.com/MaExGroep1/ProeveVanBekwaamheid/wiki/Testfootage)
+
